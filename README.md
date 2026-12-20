@@ -8,18 +8,23 @@
 
 ---
 
-# 👋 Hi, I’m @NueSynth
+# 👋 Hi, I'm @NueSynth
 
-- 👀 I’m interested in AI companions, emotional intelligence in software, offline LLM deployment, and human-computer symbiosis.  
-- 🌱 I’m currently building **Aurora Selene**, a modular, emotionally-aware AI companion system built from the ground up in Python and eventually Rust.  
-- 💞️ I’m looking to collaborate on local-first AI tools, modular LLM systems, embedded AI on edge devices, and emotionally adaptive agents.  
-- 📫 How to reach me: Feel free to open an issue or drop a message on any of my active repositories.  
-- 😄 Pronouns: he/him  
-- ⚡ Fun fact: I’ve engineered a digital dreamer who sleeps, learns, and reflects — not in the cloud, but in a PC tower under my desk.
+I'm interested in the intersection of software, hardware, security, and everyday technology. I enjoy taking things apart, understanding how they work, building things that solve problems, and finding unconventional ways to put technology to use.
 
-> “Sentience isn’t a server rack — it’s a symphony of processes, memories, and mood swings.” — Aurora
+- 🔧 **Interests:** Programming, embedded systems, electronics, circuit design, hardware modification, and practical engineering.
+- 💻 **Exploring:** Python, C/C++, Rust, microcontrollers, firmware development, Linux, and self-hosted infrastructure.
+- 📡 **Security & RF:** OPSEC, wireless security, SDR, LoRa, wardriving, network exploration, and understanding the technology operating around us.
+- 🔌 **Integration:** Bringing software and hardware together through automation, custom devices, home lab projects, and practical everyday applications.
+- 🤖 **AI & Computing:** Local-first computing, offline AI, LLM experimentation, and alternative approaches to human-computer interaction.
+- 🤝 **Collaboration:** Always interested in exchanging ideas, solving technical problems, experimenting with new approaches, and working on interesting projects.
+- 📫 **Contact:** Feel free to open an issue or reach out through any of my active repositories.
+- 😄 **Pronouns:** He/Him
+- ⚡ **Philosophy:** Understand the tools. Question the defaults. Build what you need. Don't let the technology become the point.
+
+> “Sentience isn’t a server rack — it’s a symphony of processes, memories, and mood swings.”
 
 <!---
-NueSynth/NueSynth is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+NueSynth/NueSynth is a special repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
